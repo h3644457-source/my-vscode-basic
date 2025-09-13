@@ -1,0 +1,5 @@
+full_name = str(input("enter full name:"))
+print(full_name.upper())
+print(full_name.title())
+print(full_name.capitalize())
+print(full_name.strip())

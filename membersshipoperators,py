@@ -1,0 +1,8 @@
+from test.support import is_apple
+fruits = ["apple", "banana", "cherry"]
+is_banana_in_fruits = "banana" in fruits
+is_graps_in_fruits = "graps" in fruits
+is_apple_not_in_fruits = "apple" not in fruits
+is_graps_not_in_fruits = "graps" in fruits 
+
+print("apple" in fruits)
